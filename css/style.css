@@ -166,3 +166,135 @@ h3 { color: var(--color-heading); }
 .social-links a:nth-child(2), .social-links a:hover { background: var(--color-primary); color: var(--color-white); }
 .footer__credit { margin-top: 64px; text-align: center; font: 400 12px/1.5 Arial,sans-serif; color: #9c9696; }
 .footer__credit span { color: var(--color-primary); font-size: 16px; }
+
+/* Responsive layout: desktop, tablet and phone */
+@media (max-width: 1280px) {
+  .navigation { gap: 80px; }
+  .navigation__links { gap: 40px; }
+  .hero__copy { padding-top: 9vw; }
+  .hero__actions { margin-top: 42px; gap: 14px; }
+  .hero__actions .button { min-width: 160px; }
+  .feature, .feature--reverse { gap: 7vw; }
+  .testimonial { gap: 7vw; }
+  .testimonial__card { padding: 48px; margin-left: -100px; }
+  .footer__grid { gap: 36px; }
+}
+@media (max-width: 1000px) {
+  :root { --gutter: 28px; }
+  body { font-size: 20px; }
+  .navigation { gap: 36px; min-height: 92px; }
+  .navigation__links { gap: 26px; }
+  .navigation__links a { font-size: 20px; }
+  .hero__copy { padding-top: 60px; padding-bottom: 65px; width: 52%; }
+  h1 { font-size: clamp(42px, 5.3vw, 56px); }
+  .hero__image { width: 43%; aspect-ratio: auto; height: 100%; }
+  .hero__image img { border-radius: 0 0 0 70px; }
+  .hero__play { left: 57%; top: 45%; width: 82px; height: 82px; }
+  .hero__play span { border-top-width: 12px; border-bottom-width: 12px; border-left-width: 22px; }
+  .hero__watermark { font-size: 100px; }
+  .hero__eyebrow { margin-bottom: 28px; }
+  .eyebrow { font-size: 23px; margin-bottom: 22px; }
+  .hero__actions { margin-top: 28px; }
+  .services { padding: 100px 0; }
+  .service-grid { grid-template-columns: repeat(2, 1fr); gap: 20px; }
+  .service-card, .service-card:hover, .service-card:focus-within, .service-card.is-active { min-height: 250px; padding: 34px 16px 24px; }
+  .service-card img { margin-bottom: 24px; width: 60px; height: 60px; }
+  .service-card__link { margin-top: 20px; }
+  .feature, .feature--reverse { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 35px; margin-bottom: 120px; }
+  .feature__copy p:not(.eyebrow) { margin-bottom: 26px; }
+  .feature__copy h2 { margin-bottom: 20px; }
+  .trainers { margin-bottom: 120px; }
+  .trainer-grid { gap: 30px; }
+  .trainers__arrows { margin-top: 20px; }
+  .testimonial { grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); gap: 35px; margin-bottom: 120px; }
+  .testimonial__card { padding: 32px; margin-left: -75px; margin-top: 36px; border-top-right-radius: 65px; }
+  .testimonial__card blockquote { font-size: 19px; }
+  .testimonial__arrows { bottom: 25px; right: 26px; }
+  .subscribe { padding-bottom: 120px; }
+  .footer__grid { grid-template-columns: 1.4fr 1fr 1fr; gap: 28px; }
+}
+@media (max-width: 700px) {
+  :root { --gutter: 22px; }
+  body { font-size: 18px; }
+  .navigation { min-height: 76px; gap: 15px; }
+  .navigation__links { display: flex; flex-wrap: wrap; gap: 16px; }
+  .navigation__links a { font-size: 18px; }
+  .navigation__links.is-open { display: flex; }
+  .js-enabled .navigation__links {
+    display: none; position: absolute; top: 76px; right: 0; left: 0; flex-direction: column;
+    align-items: stretch; gap: 0; padding: 12px 20px; background: var(--color-white);
+    box-shadow: var(--shadow); border-radius: 8px;
+  }
+  .js-enabled .navigation__links.is-open { display: flex; }
+  .navigation__links li a { display: block; padding: 10px 0; }
+  .navigation__links a.active::after { display: none; }
+  .menu-toggle { width: 42px; height: 42px; }
+  .hero { display: flex; flex-direction: column; min-height: auto; }
+  .hero > .container { order: 0; }
+  .hero__image { order: 1; position: relative; width: calc(100% - 2 * var(--gutter)); height: auto; aspect-ratio: 758 / 840; margin: 0 auto; z-index: 0; }
+  .hero__image img { border-radius: 0 0 0 60px; }
+  .hero__copy { width: 100%; padding: 42px 0 36px; }
+  .hero__copy h1 { font-size: clamp(46px, 10.5vw, 65px); margin-bottom: 20px; }
+  .hero__description { max-width: 540px; }
+  .hero__eyebrow { margin-bottom: 23px; }
+  .hero__actions { gap: 12px; margin-top: 28px; }
+  .button { min-height: 50px; min-width: 155px; padding: 11px 20px; font-size: 18px; }
+  .hero__actions .button { min-width: 140px; }
+  .hero__play { top: auto; bottom: 20px; left: auto; right: 35px; width: 64px; height: 64px; transform: none; }
+  .hero__dots { right: -15px; bottom: -34px; transform: scale(.65); transform-origin: bottom right; }
+  .hero__watermark { display: none; }
+  .decor-block { display: none; }
+  .services { padding: 95px 0 85px; }
+  .section-heading h2 br { display: none; }
+  .service-grid { margin-top: 35px; gap: 12px; }
+  .service-card, .service-card:hover, .service-card:focus-within, .service-card.is-active { min-height: 220px; padding: 24px 12px 16px; }
+  .service-card h3 { font-size: 20px; }
+  .service-card img { width: 52px; height: 52px; margin-bottom: 16px; }
+  .service-card__link { font-size: 18px; margin-top: 16px; }
+  .arrows { margin-top: 15px; }
+  .feature, .feature--reverse { display: flex; flex-direction: column; gap: 35px; margin-bottom: 90px; }
+  .feature__image { width: 100%; max-width: 540px; align-self: center; }
+  .feature__image--health img { border-bottom-right-radius: 65px; }
+  .feature__image--moods img { border-top-left-radius: 65px; }
+  .feature__image .dots { transform: scale(.65); }
+  .feature__copy { width: 100%; }
+  .feature__copy p:not(.eyebrow) { margin-bottom: 26px; }
+  .trainer-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px; margin-top: 32px; }
+  .trainer-card:last-child { grid-column: 1 / -1; width: min(50%, 280px); justify-self: center; }
+  .trainer-card img, .trainer-card:nth-child(2) img { aspect-ratio: 270 / 380; border-radius: 15px 15px 0 0; clip-path: none; }
+  .trainer-card h3 { margin-top: 16px; font-size: 20px; }
+  .trainer-card p { font-size: 18px; }
+  .trainers { margin-bottom: 85px; }
+  .testimonial { display: flex; flex-direction: column; gap: 32px; margin-bottom: 95px; }
+  .testimonial__image { max-width: 500px; align-self: center; border-top-left-radius: 60px; }
+  .testimonial__body { width: 100%; padding: 0; }
+  .testimonial__card { margin: 30px 0 0; padding: 35px 24px 70px; }
+  .testimonial__card figcaption { margin-top: 30px; }
+  .testimonial__dots { display: none; }
+  .testimonial__arrows { bottom: 20px; }
+  .subscribe { padding: 0 0 80px; }
+  .subscribe__form { margin-top: 30px; padding: 6px; }
+  .subscribe__form input { padding: 12px; font-size: 16px; }
+  .subscribe__form .button { min-width: 110px; padding: 9px 16px; }
+  .desktop-break { display: none; }
+  .footer { padding: 45px 0 32px; }
+  .footer__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 25px; }
+  .footer__about { grid-column: 1/-1; }
+  .footer__about > p { margin-top: 20px; }
+  .footer h3 { font-size: 22px; margin: 12px 0 20px; }
+  .footer li { font-size: 18px; }
+  .footer__credit { margin-top: 35px; }
+}
+@media (max-width: 360px) {
+  :root { --gutter: 16px; }
+  .hero__actions { flex-direction: column; align-items: stretch; }
+  .service-grid, .trainer-grid { grid-template-columns: 1fr; }
+  .trainer-card:last-child { grid-column: auto; width: 100%; }
+  .trainer-card img { max-width: 270px; margin-inline: auto; }
+  .subscribe__form { flex-direction: column; border-radius: 16px; }
+  .subscribe__form .button { width: 100%; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { transition: none !important; }
+}
