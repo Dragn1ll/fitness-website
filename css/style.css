@@ -112,3 +112,16 @@ h3 { color: var(--color-heading); }
 .feature--reverse { grid-template-columns: minmax(0, 500px) minmax(0, 566px); gap: 104px; }
 .feature--reverse .feature__image { grid-column: 2; grid-row: 1; }
 .feature--reverse .feature__copy { grid-column: 1; grid-row: 1; }
+
+/* Instructors */
+.trainers { position: relative; isolation: isolate; margin-bottom: 200px; }
+.trainer-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 80px; max-width: 970px; margin: 40px auto 0; align-items: end; }
+.trainer-card { text-align: center; }
+.trainer-card img { width: 100%; aspect-ratio: 270 / 380; height: auto; object-fit: cover; border-radius: 20px 20px 0 0; }
+.trainer-card:first-child img { clip-path: polygon(0 0, 100% 15%, 100% 100%, 0 100%); }
+.trainer-card:nth-child(2) img { aspect-ratio: 266 / 315; }
+.trainer-card:last-child img { clip-path: polygon(0 15%, 100% 0, 100% 100%, 0 100%); }
+.trainer-card h3 { font-size: 24px; color: #141414; margin-top: 38px; line-height: 1.2; }
+.trainer-card p { margin-top: 7px; font-size: 20px; }
+.trainers__arrows { margin-top: -36px; }
+.trainers__decor { left: -215px; top: -150px; }

@@ -105,7 +105,34 @@
           <a href="#trainers" class="button">Learn more</a>
         </div>
       </section>
-      <section id="trainers"></section>
+      <section class="trainers container" id="trainers" aria-labelledby="trainers-title">
+        <div class="section-heading">
+          <p class="eyebrow">Our Instructors</p>
+          <h2 id="trainers-title">Meet Our Extremly<br>Talented Trainers</h2>
+        </div>
+        <div class="trainer-grid" id="trainer-list">
+          <article class="trainer-card">
+            <img src="assets/images/jason.jpg" alt="Jason Holder" width="269" height="380" loading="lazy">
+            <h3>Jason Holder</h3>
+            <p>Cardio Expert</p>
+          </article>
+          <article class="trainer-card">
+            <img src="assets/images/monica.jpg" alt="Monica Sellesa" width="266" height="315" loading="lazy">
+            <h3>Monica Sellesa</h3>
+            <p>Nutrition Expert</p>
+          </article>
+          <article class="trainer-card">
+            <img src="assets/images/jhonson.jpg" alt="Jhonson Russoe" width="271" height="380" loading="lazy">
+            <h3>Jhonson Russoe</h3>
+            <p>Meditation Expert</p>
+          </article>
+        </div>
+        <div class="arrows trainers__arrows" aria-label="Browse trainers">
+          <button type="button" class="arrow" data-trainer="previous" aria-label="Previous trainer">←</button>
+          <button type="button" class="arrow arrow--next" data-trainer="next" aria-label="Next trainer">⟶</button>
+        </div>
+        <span class="decor-block trainers__decor" aria-hidden="true"></span>
+      </section>
       <section id="testimonials"></section>
       <section id="subscribe"></section>
     </main>
