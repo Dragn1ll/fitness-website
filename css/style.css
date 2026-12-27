@@ -78,3 +78,22 @@ h3 { color: var(--color-heading); }
 .hero__play:hover { background: #ffe8e8; }
 .hero__watermark { position: absolute; left: max(24px, calc((100% - var(--container)) / 2 - 20px)); bottom: 0; font: 600 clamp(110px, 12.5vw, 200px) / 1.6 var(--font-heading); color: rgba(255,38,37,.05); z-index: -2; pointer-events: none; }
 .hero__decor { left: 0; top: 186px; }
+
+/* Services */
+.services { padding-top: 144px; padding-bottom: 174px; }
+.service-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 30px; margin-top: 66px; align-items: start; min-height: 332px; }
+.service-card {
+  min-height: 282px; text-align: center; padding: 62px 18px 34px;
+  background: #fff; border: 1px solid #eee8e8; border-radius: 6px 6px 6px 35px;
+  transition: box-shadow .2s, padding .2s;
+}
+.service-card img { width: 68px; height: 68px; margin: 0 auto 43px; object-fit: contain; }
+.service-card h3 { font-size: 24px; line-height: 1.18; font-weight: 700; }
+.service-card__link { display: none; margin-top: 37px; font-size: 20px; color: var(--color-primary); }
+.service-card:hover, .service-card:focus-within, .service-card.is-active { min-height: 332px; box-shadow: var(--shadow); }
+.service-card:hover .service-card__link, .service-card:focus-within .service-card__link, .service-card.is-active .service-card__link { display: inline-block; }
+.service-card__link:hover { text-decoration: underline; }
+.arrows { display: flex; justify-content: flex-end; gap: 7px; align-items: center; }
+.arrow { color: var(--color-heading); font: 400 20px/1 var(--font-body); padding: 8px 0; min-width: 24px; }
+.arrow--next { font-size: 34px; color: var(--color-primary); text-shadow: 0 5px 16px #ffaaaa; }
+.arrow:hover { color: var(--color-primary); }

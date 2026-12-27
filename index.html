@@ -48,7 +48,38 @@
     </header>
 
     <main>
-      <section id="services"></section>
+      <section class="services section container" id="services" aria-labelledby="services-title">
+        <div class="section-heading">
+          <p class="eyebrow">Our Services</p>
+          <h2 id="services-title">Awesome Packages That We<br>Offer For Our Clients</h2>
+        </div>
+        <div class="service-grid">
+          <article class="service-card">
+            <img src="assets/icons/meditation.png" alt="" width="68" height="68" loading="lazy">
+            <h3>Meditation<br>Programme</h3>
+            <a href="#health" class="service-card__link">Learn more</a>
+          </article>
+          <article class="service-card">
+            <img src="assets/icons/muscle.png" alt="" width="68" height="68" loading="lazy">
+            <h3>Muscle<br>Building</h3>
+            <a href="#health" class="service-card__link">Learn more</a>
+          </article>
+          <article class="service-card is-active">
+            <img src="assets/icons/cardio.png" alt="" width="68" height="68" loading="lazy">
+            <h3>Cardio<br>Programme</h3>
+            <a href="#health" class="service-card__link">Learn more</a>
+          </article>
+          <article class="service-card">
+            <img src="assets/icons/nutrition.png" alt="" width="68" height="68" loading="lazy">
+            <h3>Nutrition<br>Supports</h3>
+            <a href="#trainers" class="service-card__link">Learn more</a>
+          </article>
+        </div>
+        <div class="arrows" aria-label="Select a service">
+          <button type="button" class="arrow" data-service="previous" aria-label="Previous service">←</button>
+          <button type="button" class="arrow arrow--next" data-service="next" aria-label="Next service">⟶</button>
+        </div>
+      </section>
       <section id="health"></section>
       <section id="moods"></section>
       <section id="trainers"></section>
