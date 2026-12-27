@@ -153,9 +153,65 @@
         </div>
         <span class="decor-block testimonial__decor" aria-hidden="true"></span>
       </section>
-      <section id="subscribe"></section>
+      <section class="subscribe container" id="subscribe" aria-labelledby="subscribe-title">
+        <h2 id="subscribe-title">Subscribe Our Fitness Articles</h2>
+        <p>Physical activity is defined as any bodily movement produced by<br class="desktop-break"> skeletal muscles that results in energy expenditure</p>
+        <form class="subscribe__form" id="subscribe-form">
+          <label class="sr-only" for="email">Email address</label>
+          <input type="email" name="email" id="email" autocomplete="email" placeholder="Type Your Email Address" required>
+          <button type="submit" class="button">Subscribe</button>
+        </form>
+        <p class="subscribe__message" id="subscribe-message" role="status"></p>
+        <span class="decor-block subscribe__decor" aria-hidden="true"></span>
+      </section>
     </main>
-    <footer id="contact"></footer>
+    <footer class="footer" id="contact">
+      <div class="container">
+        <div class="footer__grid">
+          <div class="footer__about">
+            <a class="footer__brand" href="#home">
+              <img src="assets/icons/logo.png" width="50" height="50" alt="">
+              <strong>Golds Gym</strong>
+            </a>
+            <p>A Modified Fitness Club that provide fitness &amp; nutrition related services to improve your health</p>
+            <div class="social-links" aria-label="Social networks">
+              <a href="https://www.facebook.com/" aria-label="Facebook" rel="noopener noreferrer">f</a>
+              <a href="https://twitter.com/" aria-label="Twitter" rel="noopener noreferrer">t</a>
+              <a href="https://www.google.com/" aria-label="Google" rel="noopener noreferrer">G+</a>
+              <a href="https://www.linkedin.com/" aria-label="LinkedIn" rel="noopener noreferrer">in</a>
+            </div>
+          </div>
+          <nav aria-label="Resources">
+            <h3>Resources</h3>
+            <ul>
+              <li><a href="#services">Features</a></li>
+              <li><a href="#services">Pricing</a></li>
+              <li><a href="#health">Activity</a></li>
+              <li><a href="#trainers">Instructors</a></li>
+            </ul>
+          </nav>
+          <nav aria-label="About">
+            <h3>About</h3>
+            <ul>
+              <li><a href="#subscribe">Blog</a></li>
+              <li><a href="#services">FAQs</a></li>
+              <li><a href="#subscribe">Policy</a></li>
+              <li><a href="#contact">Contact</a></li>
+            </ul>
+          </nav>
+          <nav aria-label="Helpful links">
+            <h3>Helpful Links</h3>
+            <ul>
+              <li><a href="#subscribe">Articles</a></li>
+              <li><a href="#services">Nutritions</a></li>
+              <li><a href="#services">Meditation</a></li>
+              <li><a href="#services">Services</a></li>
+            </ul>
+          </nav>
+        </div>
+        <p class="footer__credit">Created with <span aria-label="love">♡</span> by Sajib Das Supriyo for Twinkle Creative. All rights reserved</p>
+      </div>
+    </footer>
   </div>
 </body>
 </html>
