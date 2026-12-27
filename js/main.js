@@ -73,3 +73,40 @@ form.addEventListener('submit', event => {
   message.textContent = 'Email validated. This demo does not send subscriptions.';
   form.reset();
 });
+
+// Cycle through the original review and two clearly labelled demo reviews.
+const testimonialCard = document.querySelector('.testimonial__card');
+const reviewQuote = testimonialCard.querySelector('blockquote');
+const reviewAuthor = testimonialCard.querySelector('figcaption strong');
+const reviewLocation = testimonialCard.querySelector('figcaption span');
+const reviewNavigation = testimonialCard.querySelector('.testimonial__arrows');
+const reviews = [
+  { quote: reviewQuote.textContent, author: reviewAuthor.textContent, location: reviewLocation.textContent },
+  {
+    quote: '“The workouts are easy to follow, and I love having a clear routine. Each session helps me feel more confident, and the variety of classes makes it easy to stay motivated.”',
+    author: 'Emma Wilson',
+    location: 'Demo testimonial'
+  },
+  {
+    quote: '“I enjoy the friendly atmosphere and the balance between strength and cardio training. It is great to have a routine that fits my schedule and keeps me looking forward to each session.”',
+    author: 'Daniel Brooks',
+    location: 'Demo testimonial'
+  }
+];
+let activeReview = 0;
+
+reviewQuote.setAttribute('aria-live', 'polite');
+reviewQuote.setAttribute('aria-atomic', 'true');
+reviewNavigation.setAttribute('aria-label', 'Browse testimonials');
+
+reviewNavigation.querySelectorAll('button').forEach(button => {
+  button.disabled = false;
+  button.addEventListener('click', () => {
+    const direction = button.classList.contains('arrow--next') ? 1 : -1;
+    activeReview = (activeReview + direction + reviews.length) % reviews.length;
+    const review = reviews[activeReview];
+    reviewQuote.textContent = review.quote;
+    reviewAuthor.textContent = review.author;
+    reviewLocation.textContent = review.location;
+  });
+});
