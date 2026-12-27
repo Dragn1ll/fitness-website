@@ -1,0 +1,15 @@
+/* Small normalization layer for a consistent baseline in modern browsers. */
+*, *::before, *::after { box-sizing: border-box; }
+html { line-height: 1.15; -webkit-text-size-adjust: 100%; }
+body { margin: 0; }
+main { display: block; }
+h1, h2, h3, p, ul, blockquote, figure { margin: 0; }
+ul { padding: 0; list-style: none; }
+img { display: block; max-width: 100%; border-style: none; }
+a { color: inherit; text-decoration: none; }
+button, input { font: inherit; margin: 0; }
+button { cursor: pointer; }
+button, input { overflow: visible; }
+button { background: none; border: 0; }
+button:disabled { cursor: default; }
+[hidden] { display: none !important; }
