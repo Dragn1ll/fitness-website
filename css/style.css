@@ -321,3 +321,71 @@ h3 { color: var(--color-heading); }
 @media (max-width: 1000px) {
   .services::before, .services::after, .feature::before, .trainers::before, .subscribe::after { display: none; }
 }
+
+/* Figma alignment: crop the original photographs and refine desktop spacing. */
+.feature__image--health img { object-position: center top; }
+.feature__image--moods img { transform: scaleX(-1); border-radius: 2px 100px 2px 2px; }
+.trainer-card img { object-position: center top; }
+.trainer-card img[src$="jhonson.jpg"] { transform: scaleX(-1); }
+
+/* The view box changes the image crop, not its layout dimensions. */
+@supports (object-view-box: inset(0%)) {
+  .trainer-card img[src$="jason.jpg"] { object-view-box: inset(0% 12% 23% 12%); }
+  .trainer-card img[src$="monica.jpg"] { object-view-box: inset(0% 10% 18% 10%); }
+  .trainer-card img[src$="jhonson.jpg"] { object-view-box: inset(7% 10% 18% 10%); }
+}
+
+@media (min-width: 701px) {
+  /* Keep the diagonal cuts facing inward even when the trainer list rotates. */
+  .trainer-card:first-child img[src$="jhonson.jpg"] { clip-path: polygon(0 15%, 100% 0, 100% 100%, 0 100%); }
+  .trainer-card:last-child img[src$="jhonson.jpg"] { clip-path: polygon(0 0, 100% 15%, 100% 100%, 0 100%); }
+}
+
+@media (min-width: 1001px) {
+  @supports (object-view-box: inset(0%)) {
+    .hero__image img { object-view-box: inset(6% 2% 8% 13%); }
+  }
+  .navigation__links { transform: translateY(14px); }
+  .hero__watermark { bottom: -45px; }
+  .service-grid { margin-top: 58px; }
+  .services { padding-bottom: 179px; }
+  .services .arrows { position: relative; top: -18px; }
+  .service-card__link { margin-top: 31px; }
+  .feature--reverse { margin-bottom: 195px; }
+  .trainer-grid { margin-top: 32px; }
+  .trainers { margin-bottom: 192px; }
+  .testimonial { margin-bottom: 220px; }
+  .testimonial__card::before { font: 700 220px/1 Georgia, serif; left: 40%; top: 38px; }
+  .testimonial__dots { width: 160px; height: 184px; background-size: 21px 21px; }
+  .subscribe__form { margin-top: 45px; }
+  .subscribe { padding-bottom: 217px; }
+  .footer__credit { margin-top: 32px; }
+  .footer { padding-bottom: 39px; }
+
+  /* Match the positions of the faint exercise motifs in the desktop reference. */
+  .services::before { background-image: url('../assets/icons/meditation.png'); left: -150px; }
+  .services::after { background-image: url('../assets/icons/nutrition.png'); right: 260px; bottom: 0; }
+  .feature::before, .trainers::before, .subscribe::after { opacity: .23; }
+  .feature--reverse::after, .trainers::after, .testimonial::before, .subscribe::before {
+    content: ''; position: absolute; width: 52px; height: 52px;
+    background: url('../assets/icons/meditation.png') center / contain no-repeat;
+    opacity: .23; pointer-events: none; mix-blend-mode: multiply;
+  }
+  .feature--reverse::after { top: -65px; left: 260px; }
+  .trainers::after { top: 45px; right: 140px; background-image: url('../assets/icons/nutrition.png'); }
+  .testimonial::before { top: -90px; right: 160px; }
+  .subscribe::before { left: 75px; top: 310px; background-image: url('../assets/icons/cardio.png'); }
+}
+
+@media (min-width: 1281px) {
+  .hero__actions { margin-top: 64px; }
+  .trainer-grid { grid-template-columns: minmax(0, 270px) minmax(0, 266px) minmax(0, 271px); gap: 81px; }
+  .testimonial__card { padding-right: 75px; }
+  .footer__grid { grid-template-columns: minmax(0, 444fr) minmax(0, 217fr) minmax(0, 181fr) minmax(0, 148fr); }
+  .footer__about > p { margin-top: 29px; }
+  .footer h3 { font-size: 24px; margin-bottom: 33px; }
+}
+
+@media (max-width: 700px) {
+  .feature__image--moods img { border-radius: 2px 65px 2px 2px; }
+}
