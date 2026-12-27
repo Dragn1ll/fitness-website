@@ -298,3 +298,8 @@ h3 { color: var(--color-heading); }
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition: none !important; }
 }
+
+.js-enabled .navigation__links.is-collapsed { display: none; }
+@media (min-width: 701px) {
+  .js-enabled .navigation__links.is-collapsed + .menu-toggle { margin-left: auto; }
+}
