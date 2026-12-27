@@ -125,3 +125,18 @@ h3 { color: var(--color-heading); }
 .trainer-card p { margin-top: 7px; font-size: 20px; }
 .trainers__arrows { margin-top: -36px; }
 .trainers__decor { left: -215px; top: -150px; }
+
+/* Testimonial */
+.testimonial { position: relative; isolation: isolate; display: grid; grid-template-columns: minmax(0, 500px) minmax(0, 570px); gap: 100px; align-items: start; margin-bottom: 180px; }
+.testimonial__image { width: 100%; height: auto; aspect-ratio: 500 / 719; object-fit: cover; border-top-left-radius: 100px; }
+.testimonial__body { padding-top: 7px; }
+.testimonial__card { position: relative; isolation: isolate; margin-top: 64px; margin-left: -155px; background: var(--color-white); padding: 75px 60px 62px; border-radius: 2px 100px 2px 2px; box-shadow: var(--shadow); max-width: 625px; }
+.testimonial__card::before { content: '“'; font: 700 150px/1 var(--font-heading); color: rgba(255,38,37,.08); position: absolute; left: 40%; top: 50px; z-index: -1; }
+.testimonial__card blockquote { font: italic 400 22px/1.6 var(--font-heading); }
+.testimonial__card figcaption { margin-top: 50px; font-family: var(--font-heading); }
+.testimonial__card figcaption strong { display: block; font-size: 24px; line-height: 1.3; color: var(--color-heading); }
+.testimonial__card figcaption span { font-size: 18px; }
+.testimonial__arrows { position: absolute; bottom: 56px; right: 68px; }
+.testimonial__arrows button:disabled { opacity: .7; }
+.testimonial__dots { position: absolute; bottom: -48px; right: -100px; z-index: -1; }
+.testimonial__decor { right: -165px; top: -20px; }
