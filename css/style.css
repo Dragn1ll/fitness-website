@@ -303,3 +303,21 @@ h3 { color: var(--color-heading); }
 @media (min-width: 701px) {
   .js-enabled .navigation__links.is-collapsed + .menu-toggle { margin-left: auto; }
 }
+
+/* Fine decorative details and keyboard access. */
+.hero__eyebrow img { width: 24px; height: 24px; margin-left: 9px; opacity: .25; mix-blend-mode: multiply; }
+.services, .subscribe { position: relative; }
+.services::before, .services::after, .feature::before, .trainers::before, .subscribe::after {
+  content: ''; width: 52px; height: 52px; position: absolute;
+  background: url('../assets/icons/muscle.png') center / contain no-repeat;
+  opacity: .16; mix-blend-mode: multiply; pointer-events: none;
+}
+.services::before { top: 65px; left: -145px; }
+.services::after { bottom: 60px; right: 245px; background-image: url('../assets/icons/nutrition.png'); }
+.feature::before { bottom: -55px; right: 245px; background-image: url('../assets/icons/muscle.png'); }
+.feature--reverse::before { right: auto; left: -150px; top: 240px; bottom: auto; background-image: url('../assets/icons/cardio.png'); }
+.trainers::before { top: -90px; left: 210px; background-image: url('../assets/icons/cardio.png'); }
+.subscribe::after { top: 300px; right: 15px; background-image: url('../assets/icons/cardio.png'); }
+@media (max-width: 1000px) {
+  .services::before, .services::after, .feature::before, .trainers::before, .subscribe::after { display: none; }
+}
