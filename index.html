@@ -12,9 +12,50 @@
 </head>
 <body>
   <div class="page">
-    <header id="home"></header>
-    <main></main>
-    <footer></footer>
+    <header class="hero" id="home">
+      <div class="hero__image">
+        <img src="assets/images/hero.jpg" alt="Athlete carrying a yoga mat and water bottle">
+        <span class="dots hero__dots" aria-hidden="true"></span>
+      </div>
+      <div class="container">
+        <nav class="navigation" aria-label="Main navigation">
+          <a class="brand" href="#home" aria-label="Fitness home">
+            <img src="assets/icons/logo.png" width="50" height="50" alt="">
+          </a>
+          <ul class="navigation__links" id="main-menu">
+            <li><a class="active" href="#home" aria-current="page">Home</a></li>
+            <li><a href="#services">Training</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+          <button class="menu-toggle" type="button" aria-label="Toggle navigation" aria-controls="main-menu" aria-expanded="false">
+            <span></span><span></span><span></span>
+          </button>
+        </nav>
+
+        <div class="hero__copy">
+          <p class="eyebrow hero__eyebrow">Fitness Club</p>
+          <h1>Sweat, Smile<br>And Repeat</h1>
+          <p class="hero__description">A gym is a club, building, or large room, usually containing special equipment, where people go to</p>
+          <div class="hero__actions">
+            <a class="button" href="#subscribe">Join Now</a>
+            <a class="button button--outline" href="#services">Know More</a>
+          </div>
+        </div>
+      </div>
+      <a class="hero__play" href="#health" aria-label="Explore the benefits of training"><span aria-hidden="true"></span></a>
+      <span class="hero__watermark" aria-hidden="true">Exercise</span>
+      <span class="decor-block hero__decor" aria-hidden="true"></span>
+    </header>
+
+    <main>
+      <section id="services"></section>
+      <section id="health"></section>
+      <section id="moods"></section>
+      <section id="trainers"></section>
+      <section id="testimonials"></section>
+      <section id="subscribe"></section>
+    </main>
+    <footer id="contact"></footer>
   </div>
 </body>
 </html>
